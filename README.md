@@ -1,39 +1,40 @@
 # DSA Practice in Java (Pattern-Wise)
 
-Structured, pattern-wise solutions to **366 unique LeetCode problems** in **Java 21**, focusing on clean code, optimal Time & Space complexity, and interview-ready problem-solving patterns.
+Structured, pattern-wise solutions to **367 unique LeetCode problems** in **Java 21**, focusing on clean code, optimal Time & Space complexity, and interview-ready problem-solving patterns.
 
-> **Progress:** `1 / 366 Solved`  
+> **Progress:** `1 / 367 Solved`  
 > **Workflow:** Each problem is solved once under its primary pattern folder to avoid duplication. Create the `.java` file using the exact filename linked below and update `⏳ Pending` to `✅ Completed`.
 
 ---
 
-## 01. Two Pointers & Arrays (24)
-| # | Problem | Status | Solution |
-|---|---------|--------|----------|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | ✅ Completed | [LC_001_TwoSum.java](./01-Two-Pointers-And-Arrays/LC_001_TwoSum.java) |
-| 2 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | ⏳ Pending | [LC_080_RemoveDuplicatesFromSortedArrayII.java](./01-Two-Pointers-And-Arrays/LC_080_RemoveDuplicatesFromSortedArrayII.java) |
-| 3 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | ⏳ Pending | [LC_977_SquaresOfASortedArray.java](./01-Two-Pointers-And-Arrays/LC_977_SquaresOfASortedArray.java) |
-| 4 | [3Sum](https://leetcode.com/problems/3sum/) | ⏳ Pending | [LC_015_3Sum.java](./01-Two-Pointers-And-Arrays/LC_015_3Sum.java) |
-| 5 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | ⏳ Pending | [LC_016_3SumClosest.java](./01-Two-Pointers-And-Arrays/LC_016_3SumClosest.java) |
-| 6 | [4Sum](https://leetcode.com/problems/4sum/) | ⏳ Pending | [LC_018_4Sum.java](./01-Two-Pointers-And-Arrays/LC_018_4Sum.java) |
-| 7 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | ⏳ Pending | [LC_075_SortColors.java](./01-Two-Pointers-And-Arrays/LC_075_SortColors.java) |
-| 8 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | ⏳ Pending | [LC_283_MoveZeroes.java](./01-Two-Pointers-And-Arrays/LC_283_MoveZeroes.java) |
-| 9 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | ⏳ Pending | [LC_011_ContainerWithMostWater.java](./01-Two-Pointers-And-Arrays/LC_011_ContainerWithMostWater.java) |
-| 10 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | ⏳ Pending | [LC_042_TrappingRainWater.java](./01-Two-Pointers-And-Arrays/LC_042_TrappingRainWater.java) |
-| 11 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | ⏳ Pending | [LC_581_ShortestUnsortedContinuousSubarray.java](./01-Two-Pointers-And-Arrays/LC_581_ShortestUnsortedContinuousSubarray.java) |
-| 12 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | ⏳ Pending | [LC_125_ValidPalindrome.java](./01-Two-Pointers-And-Arrays/LC_125_ValidPalindrome.java) |
-| 13 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | ⏳ Pending | [LC_680_ValidPalindromeII.java](./01-Two-Pointers-And-Arrays/LC_680_ValidPalindromeII.java) |
-| 14 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | ⏳ Pending | [LC_005_LongestPalindromicSubstring.java](./01-Two-Pointers-And-Arrays/LC_005_LongestPalindromicSubstring.java) |
-| 15 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | ⏳ Pending | [LC_647_PalindromicSubstrings.java](./01-Two-Pointers-And-Arrays/LC_647_PalindromicSubstrings.java) |
-| 16 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | ⏳ Pending | [LC_217_ContainsDuplicate.java](./01-Two-Pointers-And-Arrays/LC_217_ContainsDuplicate.java) |
-| 17 | [Majority Element](https://leetcode.com/problems/majority-element/) | ⏳ Pending | [LC_169_MajorityElement.java](./01-Two-Pointers-And-Arrays/LC_169_MajorityElement.java) |
-| 18 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | ⏳ Pending | [LC_229_MajorityElementII.java](./01-Two-Pointers-And-Arrays/LC_229_MajorityElementII.java) |
-| 19 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | ⏳ Pending | [LC_189_RotateArray.java](./01-Two-Pointers-And-Arrays/LC_189_RotateArray.java) |
-| 20 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | ⏳ Pending | [LC_1752_CheckIfArrayIsSortedAndRotated.java](./01-Two-Pointers-And-Arrays/LC_1752_CheckIfArrayIsSortedAndRotated.java) |
-| 21 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | ⏳ Pending | [LC_026_RemoveDuplicatesFromSortedArray.java](./01-Two-Pointers-And-Arrays/LC_026_RemoveDuplicatesFromSortedArray.java) |
-| 22 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | ⏳ Pending | [LC_2149_RearrangeArrayElementsBySign.java](./01-Two-Pointers-And-Arrays/LC_2149_RearrangeArrayElementsBySign.java) |
-| 23 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | ⏳ Pending | [LC_118_PascalsTriangle.java](./01-Two-Pointers-And-Arrays/LC_118_PascalsTriangle.java) |
-| 24 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | ⏳ Pending | [LC_088_MergeSortedArray.java](./01-Two-Pointers-And-Arrays/LC_088_MergeSortedArray.java) |
+## 01. Two Pointers & Arrays (25)
+| #  | Problem | Status | Solution |
+|----|---------|--------|----------|
+| 1  | [Two Sum](https://leetcode.com/problems/two-sum/) | ✅ Completed | [LC_001_TwoSum.java](./01-Two-Pointers-And-Arrays/LC_001_TwoSum.java) |
+| 2  | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | ⏳ Pending | [LC_167_TwoSumII.java](./01-Two-Pointers-And-Arrays/LC_167_TwoSumII.java) |
+| 3  | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | ⏳ Pending | [LC_080_RemoveDuplicatesFromSortedArrayII.java](./01-Two-Pointers-And-Arrays/LC_080_RemoveDuplicatesFromSortedArrayII.java) |
+| 4  | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | ⏳ Pending | [LC_977_SquaresOfASortedArray.java](./01-Two-Pointers-And-Arrays/LC_977_SquaresOfASortedArray.java) |
+| 5  | [3Sum](https://leetcode.com/problems/3sum/) | ⏳ Pending | [LC_015_3Sum.java](./01-Two-Pointers-And-Arrays/LC_015_3Sum.java) |
+| 6  | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | ⏳ Pending | [LC_016_3SumClosest.java](./01-Two-Pointers-And-Arrays/LC_016_3SumClosest.java) |
+| 7  | [4Sum](https://leetcode.com/problems/4sum/) | ⏳ Pending | [LC_018_4Sum.java](./01-Two-Pointers-And-Arrays/LC_018_4Sum.java) |
+| 8  | [Sort Colors](https://leetcode.com/problems/sort-colors/) | ⏳ Pending | [LC_075_SortColors.java](./01-Two-Pointers-And-Arrays/LC_075_SortColors.java) |
+| 9  | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | ⏳ Pending | [LC_283_MoveZeroes.java](./01-Two-Pointers-And-Arrays/LC_283_MoveZeroes.java) |
+| 10 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | ⏳ Pending | [LC_011_ContainerWithMostWater.java](./01-Two-Pointers-And-Arrays/LC_011_ContainerWithMostWater.java) |
+| 11 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | ⏳ Pending | [LC_042_TrappingRainWater.java](./01-Two-Pointers-And-Arrays/LC_042_TrappingRainWater.java) |
+| 12 | [Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/) | ⏳ Pending | [LC_581_ShortestUnsortedContinuousSubarray.java](./01-Two-Pointers-And-Arrays/LC_581_ShortestUnsortedContinuousSubarray.java) |
+| 14 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | ⏳ Pending | [LC_125_ValidPalindrome.java](./01-Two-Pointers-And-Arrays/LC_125_ValidPalindrome.java) |
+| 15 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | ⏳ Pending | [LC_680_ValidPalindromeII.java](./01-Two-Pointers-And-Arrays/LC_680_ValidPalindromeII.java) |
+| 16 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | ⏳ Pending | [LC_005_LongestPalindromicSubstring.java](./01-Two-Pointers-And-Arrays/LC_005_LongestPalindromicSubstring.java) |
+| 17 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | ⏳ Pending | [LC_647_PalindromicSubstrings.java](./01-Two-Pointers-And-Arrays/LC_647_PalindromicSubstrings.java) |
+| 18 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | ⏳ Pending | [LC_217_ContainsDuplicate.java](./01-Two-Pointers-And-Arrays/LC_217_ContainsDuplicate.java) |
+| 19 | [Majority Element](https://leetcode.com/problems/majority-element/) | ⏳ Pending | [LC_169_MajorityElement.java](./01-Two-Pointers-And-Arrays/LC_169_MajorityElement.java) |
+| 20 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | ⏳ Pending | [LC_229_MajorityElementII.java](./01-Two-Pointers-And-Arrays/LC_229_MajorityElementII.java) |
+| 21 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | ⏳ Pending | [LC_189_RotateArray.java](./01-Two-Pointers-And-Arrays/LC_189_RotateArray.java) |
+| 22 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | ⏳ Pending | [LC_1752_CheckIfArrayIsSortedAndRotated.java](./01-Two-Pointers-And-Arrays/LC_1752_CheckIfArrayIsSortedAndRotated.java) |
+| 23 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | ⏳ Pending | [LC_026_RemoveDuplicatesFromSortedArray.java](./01-Two-Pointers-And-Arrays/LC_026_RemoveDuplicatesFromSortedArray.java) |
+| 24 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | ⏳ Pending | [LC_2149_RearrangeArrayElementsBySign.java](./01-Two-Pointers-And-Arrays/LC_2149_RearrangeArrayElementsBySign.java) |
+| 25 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | ⏳ Pending | [LC_118_PascalsTriangle.java](./01-Two-Pointers-And-Arrays/LC_118_PascalsTriangle.java) |
+| 26 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | ⏳ Pending | [LC_088_MergeSortedArray.java](./01-Two-Pointers-And-Arrays/LC_088_MergeSortedArray.java) |
 
 ---
 
