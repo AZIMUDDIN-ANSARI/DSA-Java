@@ -1,9 +1,8 @@
 # DSA Practice in Java (Pattern-Wise)
 
-Structured, pattern-wise solutions to **367 unique LeetCode problems** in **Java 21**, focusing on clean code, optimal Time & Space complexity, and interview-ready problem-solving patterns.
+Structured, pattern-wise solutions to **367 unique LeetCode problems** in **Java**, focusing on clean code, optimal Time & Space complexity, and interview-ready problem-solving patterns.
 
-> **Progress:** `1 / 367 Solved`  
-> **Workflow:** Each problem is solved once under its primary pattern folder to avoid duplication. Create the `.java` file using the exact filename linked below and update `⏳ Pending` to `✅ Completed`.
+> **Progress:** `1 / 367` Solved
 
 ---
 
